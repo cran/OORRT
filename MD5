@@ -1,0 +1,10 @@
+ebc1152ba336002c836423a02459e5f7 *DESCRIPTION
+9f387b7c424a9a8756800f579e3d179d *NAMESPACE
+08abcc65ddb2d979f37552b33c55a0c1 *R/Chaudhuri&mukerjee_estimator.R
+eef5f2ef154f98f5b4d2c55524d3ffbc *R/OORRT_simulation.R
+fb68dc763655945ec6beab1ef5726a54 *R/pushadapu_estimator.R
+ad0426219a5c764a7518011cf13562b0 *R/warner_estimator.R
+176ff2a2511c061b0ec5d30cb0a97729 *man/cm_estimator.Rd
+0171e210287e2539859ac2190112c152 *man/oorrt_pushadapu_estimator.Rd
+f9d6153a3dae64db572323b7d0161e9e *man/orrt_simulation.Rd
+aa1d15f211225c19b004c9150163fb9d *man/warner_estimator.Rd
